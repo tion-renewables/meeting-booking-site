@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Tion "T" aus dem Wortzeichen (src/components/Wordmark.astro), auf Charcoal, Markengrün #51b497. -->
+  <rect width="64" height="64" rx="12" fill="#282b31"/>
+  <path transform="translate(9.5 17) scale(0.8)" fill="#51b497" d="M23.042 37.385V20.042a7.22 7.22 0 0 1 2.11-5.1l4.887-4.9.8-.8.62-.622H12.911v.007L0 8.608V0h56.2v8.608H36.526c-.1 0-.2 0-.3.01h-3.9c-.186.077-.614.631-.692 4.1v24.667h-8.592Z"/>
+</svg>
